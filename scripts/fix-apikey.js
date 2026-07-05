@@ -1,0 +1,1 @@
+const fs=require("fs");let c=fs.readFileSync("src/twap.ts","utf8");c=c.replace(" apiKey: process.env.PUMP4DEV_API_KEY,","const apiKey=process.env.PUMP4DEV_API_KEY;if(!apiKey)throw new Error(\"PUMP4DEV_API_KEY environment variable is required\");const pumpClient=new Pump4DevClient({apiKey,");fs.writeFileSync("src/twap.ts",c);console.log("Fixed")

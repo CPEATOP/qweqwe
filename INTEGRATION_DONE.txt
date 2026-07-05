@@ -1,0 +1,12 @@
+PUMP4DEV API INTEGRATION COMPLETE
+
+DONE:
+- Pump4DevClient added to src/pumpfun/client.ts
+- src/twap.ts updated for Pump4Dev API
+- API key validation added
+- Build successful
+
+API: https://pump4dev.fun/api/v1
+Key: p4d_aca08198d0abc97b26d08311094a12555aa22cfbe6fa2f92
+
+TO RUN: npm run serve

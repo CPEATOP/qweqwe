@@ -1,0 +1,10 @@
+node_modules/
+dist/
+*.log
+
+# Secrets — never commit keypairs or environment files
+.env
+.env.*
+!.env.example
+*.keypair.json
+keypairs/

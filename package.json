@@ -1,0 +1,48 @@
+{
+  "name": "jito-mev-protect",
+  "version": "1.0.0",
+  "description": "Defensive Jito bundle integration for single-owner MEV / sandwich protection on Solana",
+  "license": "MIT",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "postinstall": "node scripts/fix-jito-ts.js",
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "clean": "rm -rf dist",
+    "example": "node -r dotenv/config dist/example.js",
+    "example:ts": "node -r dotenv/config -r ts-node/register src/example.ts",
+    "distribute": "node -r dotenv/config dist/distribute.js",
+    "distribute:ts": "node -r dotenv/config -r ts-node/register src/distribute.ts",
+    "twap": "node -r dotenv/config dist/twap.js",
+    "twap:ts": "node -r dotenv/config -r ts-node/register src/twap.ts",
+    "serve": "node -r dotenv/config dist/twap.js --serve",
+    "serve:ts": "node -r dotenv/config -r ts-node/register src/twap.ts --serve"
+  },
+  "dependencies": {
+    "@coral-xyz/anchor": "^0.30.1",
+    "@solana/spl-token": "0.4.14",
+    "@solana/web3.js": "^1.95.4",
+    "bs58": "^6.0.0",
+    "dotenv": "^16.4.5",
+    "express": "^4.22.2",
+    "form-data": "^4.0.6",
+    "jito-ts": "4.2.1",
+    "node-fetch": "^2.7.0"
+  },
+  "devDependencies": {
+    "@types/express": "^4.17.25",
+    "@types/node": "^20.14.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.6.3"
+  },
+  "overrides": {
+    "@solana/web3.js": "^1.95.4"
+  },
+  "resolutions": {
+    "@solana/web3.js": "^1.95.4"
+  }
+}
